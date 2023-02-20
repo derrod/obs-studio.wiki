@@ -41,7 +41,7 @@ For the purposes of this list, `TS` also includes M3U8 (HLS).
 |----------|---------------|-------------------|-------------|---------------|
 | **AAC**  | Any           | MP4, MOV, MKV, TS | MP4, MKV    | MOV, MKV      |
 | **ALAC** | MP4, MOV, MKV | MP4, MOV, MKV     | MP4, MKV    | MOV, MKV      |
-| **FLAC** | MP4[1], MKV   | MP4[5], MKV       | MP4[1], MKV | MKV           |
+| **FLAC** | MP4[5], MKV   | MP4[5], MKV       | MP4[5], MKV | MKV           |
 | **Opus** | MP4, MKV, TS  | MP4, MKV, TS      | MP4, MKV    | MKV           |
 | **PCM**  | MOV, MKV      | MOV, MKV          | MKV         | MOV, MKV      |
 
