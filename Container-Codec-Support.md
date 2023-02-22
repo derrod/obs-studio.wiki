@@ -10,7 +10,7 @@ Note: Everything here assumes the early 2023 obs-deps FFmpeg muxers being used.
 | MP4 | ✅ | ✅ | ✅ | ❌ |
 | MOV | ✅ | ✅ | ❌ | ✅ |
 | MKV | ✅ | ✅ | ✅ | ✅ |
-| M3U8 (HLS) | ✅ | ✅ | ❌[1] | ❌ |
+| M3U8 (HLS) | ✅ | ✅ | ❌[1,2] | ❌ |
 | TS | ✅ | ✅ | ❌[2] | ❌ |
 
 [1]: HLS with fMP4 supports AV1, but is not supported by OBS  
@@ -21,7 +21,7 @@ Note: Everything here assumes the early 2023 obs-deps FFmpeg muxers being used.
 | Containers | AAC | ALAC | FLAC | Opus | PCM |
 |---|---|---|---|---|---|
 | FLV | ✅ | ❌ | ❌ | ❌ | ❌ |
-| MP4 | ✅ | ✅ | ✅[3] | ✅[3] | ❌[4] |
+| MP4 | ✅ | ✅ | ☑[3] | ☑[3] | ❌[4] |
 | MOV | ✅ | ✅ | ❌ | ❌ | ✅ |
 | MKV | ✅ | ✅ | ✅ | ✅ | ✅ |
 | M3U8 (HLS) | ✅ | ❌ | ❌ | ✅ | ❌ |
